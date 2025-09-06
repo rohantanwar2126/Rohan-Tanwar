@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohan Tanwar - Full Stack Developer & AI Enthusiast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <h1 class="loading-title">ROHAN TANWAR</h1>
+            <p class="loading-subtitle">Initializing Portfolio System...</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">Loading: <span id="loading-percentage">0</span>%</p>
+            <div class="loading-info">
+                <p>SYSTEM: Portfolio v3.0</p>
+                <p>THEME: Aqua Fusion</p>
+                <p>STATUS: Initializing Dynamic Environment...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <img src="rohan-photo.jpg" alt="Rohan Tanwar" class="logo-photo">
+                </div>
+                <span>RT</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <canvas id="particles-canvas"></canvas>
+            <div class="grid-overlay"></div>
+            <!-- 3D Particle Effects -->
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-main">
+                <div class="hero-left">
+                <h1 class="hero-title">
+                    <span class="title-line">ROHAN</span>
+                    <span class="title-line">TANWAR</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                        Passionate Full Stack Developer & AI Enthusiast from Haryana, India. 
+                        Currently pursuing BCA at Lovely Professional University, building innovative 
+                        solutions and exploring the future of technology.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Get In Touch
+                        </a>
+                        <a href="#projects" class="btn-secondary">
+                            <i class="fas fa-folder-open"></i>
+                            View Work
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">18</span>
+                            <span class="stat-label">Years Old</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-image">
+                        <div class="image-container">
+                            <div class="profile-card">
+                                <div class="card-header">
+                                    <div class="status-indicator"></div>
+                                    <span>rohan_tanwar.exe</span>
+                                </div>
+                                <div class="card-content">
+                                    <div class="profile-avatar">
+                                        <img src="rohan-photo.jpg" alt="Rohan Tanwar" class="profile-photo">
+                                    </div>
+                                    <div class="profile-info">
+                                        <h3>Rohan Tanwar</h3>
+                                        <p>Full Stack Developer</p>
+                                        <div class="tech-stack">
+                                            <span class="tech-tag">JavaScript</span>
+                                            <span class="tech-tag">React</span>
+                                            <span class="tech-tag">Node.js</span>
+                                            <span class="tech-tag">Python</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/rohantanwar2126" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rohan-tanwar-751528318/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://x.com/coderohan100" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/rohan.tanwar15/" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-section="about">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ABOUT ME</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">A passionate young developer with a vision to become a Full Stack Developer and AI expert</p>
+            </div>
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="about-avatar">
+                        <div class="avatar-container">
+                            <div class="profile-image-wrapper">
+                                <img src="rohan-photo.jpg" alt="Rohan Tanwar" class="about-photo">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-code"></i>
+                                        <span>Developer</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Haryana, India</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label">Education</span>
+                                <span class="info-value">BCA at Lovely Professional University</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div>
+                                <span class="info-label">Age</span>
+                                <span class="info-value">18 years old</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="mission-card">
+                        <h3>My Mission</h3>
+                        <p>To become a Full Stack Developer and AI expert while building a strong online presence. I believe in continuous learning and pushing the boundaries of what's possible with technology.</p>
+                    </div>
+                    <div class="interests-grid">
+                        <h3>What I'm Passionate About</h3>
+                        <div class="interests">
+                            <div class="interest-item">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>Web Development</h4>
+                                    <p>Building modern web applications</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-gamepad"></i>
+                                <div>
+                                    <h4>Game Development</h4>
+                                    <p>Creating interactive gaming experiences</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-brain"></i>
+                                <div>
+                                    <h4>AI & Machine Learning</h4>
+                                    <p>Exploring the future of technology</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-dumbbell"></i>
+                                <div>
+                                    <h4>Bodybuilding</h4>
+                                    <p>Building strength and discipline</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-book-open"></i>
+                                <div>
+                                    <h4>Learning Programming</h4>
+                                    <p>C, JavaScript, HTML/CSS</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-target"></i>
+                                <div>
+                                    <h4>Building Projects</h4>
+                                    <p>Turning ideas into reality</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-navigation">
+            <button class="cyber-button secondary" data-section="projects">
+                <i class="fas fa-arrow-right"></i>
+                View Projects
+            </button>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">PROJECTS</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">Showcasing my journey through code, from web applications to game development concepts</p>
+            </div>
+            <div class="projects-content">
+                <div class="featured-projects">
+                    <h3>Featured Projects</h3>
+                    <div class="projects-grid featured">
+                        <div class="project-card featured">
+                            <div class="project-image">
+                                <i class="fas fa-globe"></i>
+                                <span class="project-category">Web Development</span>
+                            </div>
+                            <div class="project-content">
+                                <h4>Personal Portfolio Website</h4>
+                                <p>A stunning 3D animated portfolio built with modern technologies. Features dark cyberpunk theme with red glow effects.</p>
+                                <div class="project-tech">
+                                    <span>Next.js</span>
+                                    <span>React Three Fiber</span>
+                                    <span>TypeScript</span>
+                                    <span>TailwindCSS</span>
+                                </div>
+                                                        <div class="project-links">
+                            <a href="https://github.com/rohantanwar2126" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link live" onclick="showNotification('Live demo coming soon!', 'info')">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                            </div>
+                        </div>
+                        <div class="project-card featured">
+                            <div class="project-image">
+                                <i class="fas fa-code"></i>
+                                <span class="project-category">Programming</span>
+                            </div>
+                            <div class="project-content">
+                                <h4>C Programming Projects</h4>
+                                <p>Collection of C programming projects including data structures, algorithms, and system programming concepts.</p>
+                                <div class="project-tech">
+                                    <span>C</span>
+                                    <span>Data Structures</span>
+                                    <span>Algorithms</span>
+                                    <span>System Programming</span>
+                                </div>
+                                                        <div class="project-links">
+                            <a href="https://github.com/rohantanwar2126" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="all-projects">
+                    <h3>All Projects</h3>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="project-category">Web Development</span>
+                            </div>
+                            <div class="project-content">
+                                <h4>Amazon Clone Frontend</h4>
+                                <p>A fully responsive e-commerce frontend clone of Amazon built with modern web technologies. Features product listings, shopping cart, user authentication, and payment integration.</p>
+                                <div class="project-tech">
+                                    <span>React</span>
+                                    <span>JavaScript</span>
+                                    <span>CSS3</span>
+                                    <span>HTML5</span>
+                                </div>
+                                                        <div class="project-links">
+                            <a href="https://github.com/rohantanwar2126" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link live" onclick="showNotification('Live demo coming soon!', 'info')">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <i class="fas fa-brain"></i>
+                                <span class="project-category">AI/ML</span>
+                            </div>
+                            <div class="project-content">
+                                <h4>AI Learning Projects</h4>
+                                <p>Machine learning and AI projects exploring neural networks and computer vision.</p>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>TensorFlow</span>
+                                    <span>OpenCV</span>
+                                </div>
+                                                        <div class="project-links">
+                            <a href="https://github.com/rohantanwar2126" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span class="project-category">Mobile Development</span>
+                            </div>
+                            <div class="project-content">
+                                <h4>Fitness Tracking App</h4>
+                                <p>A comprehensive fitness tracking application with workout planning and progress monitoring.</p>
+                                <div class="project-tech">
+                                    <span>React Native</span>
+                                    <span>Firebase</span>
+                                    <span>Redux</span>
+                                </div>
+                                                        <div class="project-links">
+                            <a href="https://github.com/rohantanwar2126" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-navigation">
+            <button class="cyber-button secondary" data-section="skills">
+                <i class="fas fa-arrow-right"></i>
+                View Skills
+            </button>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">SKILLS</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">My technical expertise and continuous learning journey in the world of technology</p>
+            </div>
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>C Programming</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>HTML/CSS</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="60"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="fas fa-globe"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>React</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Next.js</span>
+                                    <span>65%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="65"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Node.js</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="60"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>TailwindCSS</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="learning-goals">
+                    <h3>Learning Goals & Progress</h3>
+                    <div class="goals-grid">
+                        <div class="goal-card">
+                            <div class="goal-header">
+                                <h4>Full Stack Development</h4>
+                                <span>70/100</span>
+                            </div>
+                            <div class="goal-progress">
+                                <div class="goal-fill" data-width="70"></div>
+                            </div>
+                            <p>30% remaining to master</p>
+                        </div>
+                        <div class="goal-card">
+                            <div class="goal-header">
+                                <h4>AI/ML Mastery</h4>
+                                <span>40/100</span>
+                            </div>
+                            <div class="goal-progress">
+                                <div class="goal-fill" data-width="40"></div>
+                            </div>
+                            <p>60% remaining to master</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-navigation">
+            <button class="cyber-button secondary" data-section="contact">
+                <i class="fas fa-arrow-right"></i>
+                Contact Me
+            </button>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">CONTACT</h2>
+                <div class="title-line"></div>
+                <p class="section-subtitle">Let's connect and build something amazing together. I'm always open to new opportunities and collaborations.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <h3>Get In Touch</h3>
+                        <p>Whether you have a project in mind, want to collaborate, or just want to say hello, I'd love to hear from you. Let's discuss how we can work together to bring your ideas to life.</p>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:coderohan100@gmail.com">coderohan100@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+91 9253618704">+91 92536 18704</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span>Haryana, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="https://github.com/rohantanwar2126" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/rohan-tanwar-751528318/" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://x.com/coderohan100" target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://www.instagram.com/rohan.tanwar15/" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="cyber-button">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                        <p class="form-note">All fields are required. Your message will be sent directly to my email.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Rohan Tanwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" data-section="home">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html> 
